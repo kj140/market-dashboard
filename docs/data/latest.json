@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T12:00:08+09:00",
-  "evaluated": true,
+  "generated_at": "2026-12-06T11:38:20+09:00",
+  "evaluated": false,
   "market_dates": {
     "us": "2026-12-04",
     "jp": "2026-12-04"
@@ -12,7 +12,7 @@
   "metrics": {
     "fg": {
       "label": "Fear & Greed",
-      "value": 39.8285714285714,
+      "value": 39.8571428571429,
       "status": "live",
       "as_of": "2026-12-04",
       "unit": "",
@@ -123,7 +123,7 @@
     },
     "wti": {
       "label": "WTI 原油",
-      "value": 83.06999969482422,
+      "value": 83.1500015258789,
       "status": "live",
       "as_of": "2026-12-04",
       "unit": "ドル",
@@ -165,7 +165,7 @@
       "unit": "倍",
       "stale_evals": 0,
       "extra": {
-        "days_since_update": 23,
+        "days_since_update": 24,
         "overdue": true
       }
     },
@@ -177,7 +177,7 @@
       "unit": "倍",
       "stale_evals": 0,
       "extra": {
-        "days_since_update": 23,
+        "days_since_update": 24,
         "overdue": true
       }
     }
