@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-11T20:04:51+09:00",
+  "generated_at": "2026-12-12T20:24:34+09:00",
   "evaluated": true,
   "market_dates": {
-    "us": "2026-12-10",
+    "us": "2026-12-11",
     "jp": "2026-12-11"
   },
   "market_fetch": {
@@ -12,7 +12,7 @@
   "metrics": {
     "fg": {
       "label": "Fear & Greed",
-      "value": 24.0857142857143,
+      "value": 24.4571428571429,
       "status": "live",
       "as_of": "2026-12-11",
       "unit": "",
@@ -21,9 +21,9 @@
     },
     "ndx_drop": {
       "label": "NASDAQ100 高値からの下落率",
-      "value": 16.8,
+      "value": 15.7,
       "status": "live",
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "unit": "%",
       "stale_evals": 0,
       "extra": {}
@@ -39,21 +39,21 @@
     },
     "sox_drop": {
       "label": "SOX 高値からの下落率",
-      "value": 39.9,
+      "value": 37.4,
       "status": "live",
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "unit": "%",
       "stale_evals": 0,
       "extra": {
-        "days": 120,
+        "days": 121,
         "peak_date": "2026-06-22"
       }
     },
     "ndx_gap": {
       "label": "NASDAQ100 200日線からの乖離",
-      "value": -7.8,
+      "value": -6.7,
       "status": "live",
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "unit": "%",
       "stale_evals": 0,
       "extra": {}
@@ -69,27 +69,27 @@
     },
     "sox_gap": {
       "label": "SOX 200日線からの乖離",
-      "value": -20.0,
+      "value": -16.6,
       "status": "live",
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "unit": "%",
       "stale_evals": 0,
       "extra": {}
     },
     "us10y": {
       "label": "米10年債利回り",
-      "value": 4.92,
+      "value": 4.93,
       "status": "live",
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "unit": "%",
       "stale_evals": 0,
       "extra": {}
     },
     "us10y_streak": {
       "label": "米10年債 4.5%以上の連続日数",
-      "value": 108.0,
+      "value": 109.0,
       "status": "live",
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "unit": "日",
       "stale_evals": 0,
       "extra": {}
@@ -105,7 +105,7 @@
     },
     "gdp_spread": {
       "label": "名目GDP成長率 − 米10年債利回り",
-      "value": 1.1,
+      "value": 1.09,
       "status": "live",
       "as_of": "2026-07-01",
       "unit": "%",
@@ -123,18 +123,18 @@
     },
     "wti": {
       "label": "WTI 原油",
-      "value": 81.91000366210938,
+      "value": 77.19999694824219,
       "status": "live",
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "unit": "ドル",
       "stale_evals": 0,
       "extra": {}
     },
     "usdjpy_1m": {
       "label": "ドル円 1か月変化率",
-      "value": 1.97,
+      "value": 1.8,
       "status": "live",
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "unit": "%",
       "stale_evals": 0,
       "extra": {}
@@ -150,9 +150,9 @@
     },
     "effr": {
       "label": "実効FF金利",
-      "value": 3.89,
+      "value": 4.14,
       "status": "live",
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "unit": "%",
       "stale_evals": 0,
       "extra": {}
@@ -165,7 +165,7 @@
       "unit": "倍",
       "stale_evals": 0,
       "extra": {
-        "days_since_update": 29,
+        "days_since_update": 30,
         "overdue": true
       }
     },
@@ -177,7 +177,7 @@
       "unit": "倍",
       "stale_evals": 0,
       "extra": {
-        "days_since_update": 29,
+        "days_since_update": 30,
         "overdue": true
       }
     }
@@ -221,16 +221,16 @@
         }
       ],
       "missing": [],
-      "reason": "米10年債4.5%以上 108日連続／NASDAQ100 200日線比-7.8%／CPI 前年比 3.7%",
+      "reason": "米10年債4.5%以上 109日連続／NASDAQ100 200日線比-6.7%／CPI 前年比 3.7%",
       "prev_ratio": 20
     },
     "jp": {
       "points": -4,
-      "ratio": 20,
+      "ratio": 10,
       "raw_ratio": 10,
       "ratio_excl_manual": 20,
       "on_hold": false,
-      "pending_down": 10,
+      "pending_down": null,
       "contributions": [
         {
           "key": "n225_drop",
@@ -307,7 +307,7 @@
         }
       ],
       "missing": [],
-      "reason": "SOX 高値比-39.9%（日柄120日）／SOX 予想PER 14.2倍（手入力 11/12・要更新）／SOX 200日線比-20.0%",
+      "reason": "SOX 高値比-37.4%（日柄121日）／SOX 予想PER 14.2倍（手入力 11/12・要更新）／SOX 200日線比-16.6%",
       "prev_ratio": 0
     }
   },
@@ -316,10 +316,10 @@
       "symbol": "VTI",
       "name": "VTI",
       "area": "us",
-      "price": 347.489990234375,
-      "drop_pct": 9.4,
+      "price": 348.3800048828125,
+      "drop_pct": 9.1,
       "verdict": "保有",
-      "reason": "高値から-9.4%。米10年債4.5%以上 108日連続／NASDAQ100 200日線比-7.8%。米国株全体。分散が効いており個別より値動きは穏やか。",
+      "reason": "高値から-9.1%。米10年債4.5%以上 109日連続／NASDAQ100 200日線比-6.7%。米国株全体。分散が効いており個別より値動きは穏やか。",
       "prev_verdict": "保有"
     },
     {
@@ -328,7 +328,7 @@
       "area": "jp",
       "price": 599.9000244140625,
       "drop_pct": 20.1,
-      "verdict": "保有",
+      "verdict": "買い増し",
       "reason": "高値から-20.1%。日経平均 高値比-20.5%／TOPIX 予想PER 13.7倍（手入力 11/12・要更新）。日経平均連動。円高局面で下押しされやすい。",
       "prev_verdict": "保有"
     },
@@ -336,20 +336,20 @@
       "symbol": "NVDA",
       "name": "エヌビディア",
       "area": "semi",
-      "price": 125.56999969482422,
-      "drop_pct": 47.4,
+      "price": 127.52999877929688,
+      "drop_pct": 46.6,
       "verdict": "買い増し",
-      "reason": "高値から-47.4%。SOX 高値比-39.9%（日柄120日）／SOX 予想PER 14.2倍（手入力 11/12・要更新）。AI向けGPUの中心銘柄。ハイパースケーラーの設備投資に直結。",
+      "reason": "高値から-46.6%。SOX 高値比-37.4%（日柄121日）／SOX 予想PER 14.2倍（手入力 11/12・要更新）。AI向けGPUの中心銘柄。ハイパースケーラーの設備投資に直結。",
       "prev_verdict": "買い増し"
     },
     {
       "symbol": "SOXL",
       "name": "SOXL（半導体ブル3倍）",
       "area": "semi",
-      "price": 30.559999465942383,
-      "drop_pct": 89.8,
+      "price": 33.72999954223633,
+      "drop_pct": 88.8,
       "verdict": "買い増し",
-      "reason": "高値から-89.8%。SOX 高値比-39.9%（日柄120日）／SOX 予想PER 14.2倍（手入力 11/12・要更新）。3倍レバレッジ。下落・横ばいで目減りが大きい。警戒時は最初に減らし、大底時は買い増し候補。",
+      "reason": "高値から-88.8%。SOX 高値比-37.4%（日柄121日）／SOX 予想PER 14.2倍（手入力 11/12・要更新）。3倍レバレッジ。下落・横ばいで目減りが大きい。警戒時は最初に減らし、大底時は買い増し候補。",
       "prev_verdict": "買い増し"
     },
     {
@@ -359,7 +359,7 @@
       "price": 43310.0,
       "drop_pct": 50.9,
       "verdict": "買い増し",
-      "reason": "高値から-50.9%。SOX 高値比-39.9%（日柄120日）／SOX 予想PER 14.2倍（手入力 11/12・要更新）。後工程の製造装置。半導体の設備投資サイクルに遅れて動く。",
+      "reason": "高値から-50.9%。SOX 高値比-37.4%（日柄121日）／SOX 予想PER 14.2倍（手入力 11/12・要更新）。後工程の製造装置。半導体の設備投資サイクルに遅れて動く。",
       "prev_verdict": "買い増し"
     },
     {
@@ -369,7 +369,7 @@
       "price": 7073.0,
       "drop_pct": 63.6,
       "verdict": "買い増し",
-      "reason": "高値から-63.6%。SOX 高値比-39.9%（日柄120日）／SOX 予想PER 14.2倍（手入力 11/12・要更新）。前工程（洗浄）の製造装置。設備投資サイクルに連動。",
+      "reason": "高値から-63.6%。SOX 高値比-37.4%（日柄121日）／SOX 予想PER 14.2倍（手入力 11/12・要更新）。前工程（洗浄）の製造装置。設備投資サイクルに連動。",
       "prev_verdict": "買い増し"
     },
     {
@@ -379,7 +379,7 @@
       "price": 8750.0,
       "drop_pct": 75.8,
       "verdict": "買い増し",
-      "reason": "高値から-75.8%。SOX 高値比-39.9%（日柄120日）／SOX 予想PER 14.2倍（手入力 11/12・要更新）。NANDメモリー。メモリー市況の振れが大きく、下落局面で先に崩れやすい。",
+      "reason": "高値から-75.8%。SOX 高値比-37.4%（日柄121日）／SOX 予想PER 14.2倍（手入力 11/12・要更新）。NANDメモリー。メモリー市況の振れが大きく、下落局面で先に崩れやすい。",
       "prev_verdict": "買い増し"
     }
   ],
