@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T20:24:34+09:00",
-  "evaluated": true,
+  "generated_at": "2026-12-13T18:15:22+09:00",
+  "evaluated": false,
   "market_dates": {
     "us": "2026-12-11",
     "jp": "2026-12-11"
@@ -165,7 +165,7 @@
       "unit": "倍",
       "stale_evals": 0,
       "extra": {
-        "days_since_update": 30,
+        "days_since_update": 31,
         "overdue": true
       }
     },
@@ -177,7 +177,7 @@
       "unit": "倍",
       "stale_evals": 0,
       "extra": {
-        "days_since_update": 30,
+        "days_since_update": 31,
         "overdue": true
       }
     }
