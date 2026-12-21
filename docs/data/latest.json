@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T08:58:12+09:00",
-  "evaluated": true,
+  "generated_at": "2026-12-21T09:37:57+09:00",
+  "evaluated": false,
   "market_dates": {
     "us": "2026-12-18",
     "jp": "2026-12-18"
@@ -123,18 +123,18 @@
     },
     "wti": {
       "label": "WTI 原油",
-      "value": 81.25,
+      "value": 81.20999908447266,
       "status": "live",
-      "as_of": "2026-12-18",
+      "as_of": "2026-12-20",
       "unit": "ドル",
       "stale_evals": 0,
       "extra": {}
     },
     "usdjpy_1m": {
       "label": "ドル円 1か月変化率",
-      "value": 1.25,
+      "value": 1.2,
       "status": "live",
-      "as_of": "2026-12-18",
+      "as_of": "2026-12-21",
       "unit": "%",
       "stale_evals": 0,
       "extra": {}
@@ -165,7 +165,7 @@
       "unit": "倍",
       "stale_evals": 0,
       "extra": {
-        "days_since_update": 38,
+        "days_since_update": 39,
         "overdue": true
       }
     },
@@ -177,7 +177,7 @@
       "unit": "倍",
       "stale_evals": 0,
       "extra": {
-        "days_since_update": 38,
+        "days_since_update": 39,
         "overdue": true
       }
     }
